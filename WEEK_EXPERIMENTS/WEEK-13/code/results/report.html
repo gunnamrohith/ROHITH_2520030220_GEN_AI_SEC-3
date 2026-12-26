@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experiment 13 | Course material search</title>
+<style>
+body{margin:42px auto;padding:0 5%;max-width:960px;font:16px/1.5 -apple-system,Arial,sans-serif;color:#182e42}
+header{border-top:5px solid #116860;padding-top:24px}
+small{color:#116860;font-weight:650;letter-spacing:1px}
+h1{font-size:clamp(29px,5vw,46px);letter-spacing:-1.5px;margin:8px 0}
+h2{margin:32px 0 8px}p{margin:8px 0 16px;color:#42596b}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 7px;border-bottom:1px solid #dae2e8}
+th{background:#edf4f3;color:#234c4b;font-size:14px}
+article,tr{break-inside:avoid}article{padding:17px 0}article p{margin:3px 0 8px;font-size:14px}
+div{overflow:auto}.good{color:#076e50;font-weight:bold}.miss{color:#974210}
+@media print{body{font-size:11px;padding:0;margin:0}th,article p{font-size:11px}td,th{padding:5px}div{overflow:visible}h2{break-after:avoid}}
+</style><header><small>25CS2207E &nbsp; / &nbsp; EXPERIMENT 13</small>
+<h1>Course material search</h1><p>12 course passages · 16 labelled queries · sentence-transformers/all-MiniLM-L6-v2</p></header>
+<h2>Retrieval results</h2><div><table><tr><th>Method</th><th>Hit@1</th><th>Hit@3</th><th>MRR</th><th>NDCG@3</th></tr><tr><td>TF-IDF</td><td>62.50%</td><td>81.25%</td><td>0.698</td><td>0.727</td></tr><tr><td>BM25</td><td>62.50%</td><td>81.25%</td><td>0.708</td><td>0.735</td></tr><tr><td>Sentence Transformers</td><td>81.25%</td><td>93.75%</td><td>0.887</td><td>0.891</td></tr></table></div><p>Hit@1 and Hit@3 count how often the target appears first or in the top three.
+MRR rewards earlier matches across the full ranking. NDCG@3 gives more credit to earlier hits in the first three.
+Each question has one target. Higher values are better on this set.</p>
+<h2>First place by question type</h2><div><table><tr><th>Question type</th><th>TF-IDF</th><th>BM25</th><th>Sentence Transformers</th></tr><tr><td>Keyword</td><td>8 / 8</td><td>8 / 8</td><td>8 / 8</td></tr><tr><td>Paraphrase</td><td>2 / 8</td><td>2 / 8</td><td>5 / 8</td></tr></table></div><h2>Question review</h2>
+<p>Read each row from left to right. A keyword search with no matching words returns no results.
+Compare ranks across methods because the raw scores use different scales.</p><article><b>Q01 · How does TF-IDF weight a word?</b>
+<p>Target D01 · TF-IDF &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D01</td>
+<td>TF-IDF</td><td class="good">1</td></tr><tr><td>BM25</td><td>D01</td>
+<td>TF-IDF</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D01 / D03 / D02</td>
+<td>TF-IDF</td><td class="good">1</td></tr></table></div></article><article><b>Q02 · How does BM25 handle document length?</b>
+<p>Target D02 · BM25 &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D02 / D09 / D07</td>
+<td>BM25</td><td class="good">1</td></tr><tr><td>BM25</td><td>D02 / D09 / D07</td>
+<td>BM25</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D02 / D09 / D07</td>
+<td>BM25</td><td class="good">1</td></tr></table></div></article><article><b>Q03 · What do Sentence Transformers encode?</b>
+<p>Target D03 · Sentence embeddings &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D03</td>
+<td>Sentence embeddings</td><td class="good">1</td></tr><tr><td>BM25</td><td>D03</td>
+<td>Sentence embeddings</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D03 / D06 / D10</td>
+<td>Sentence embeddings</td><td class="good">1</td></tr></table></div></article><article><b>Q04 · What is cosine similarity?</b>
+<p>Target D04 · Cosine similarity &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D04</td>
+<td>Cosine similarity</td><td class="good">1</td></tr><tr><td>BM25</td><td>D04</td>
+<td>Cosine similarity</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D04 / D03 / D10</td>
+<td>Cosine similarity</td><td class="good">1</td></tr></table></div></article><article><b>Q05 · What does hybrid retrieval combine?</b>
+<p>Target D05 · Hybrid retrieval &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D05 / D06</td>
+<td>Hybrid retrieval</td><td class="good">1</td></tr><tr><td>BM25</td><td>D05 / D06</td>
+<td>Hybrid retrieval</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D05 / D09 / D06</td>
+<td>Hybrid retrieval</td><td class="good">1</td></tr></table></div></article><article><b>Q06 · What does RAG fetch before generation?</b>
+<p>Target D06 · Retrieval-augmented generation (RAG) &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D06</td>
+<td>Retrieval-augmented generation (RAG)</td><td class="good">1</td></tr><tr><td>BM25</td><td>D06</td>
+<td>Retrieval-augmented generation (RAG)</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D06 / D10 / D05</td>
+<td>Retrieval-augmented generation (RAG)</td><td class="good">1</td></tr></table></div></article><article><b>Q07 · How can I get rid of the same heading printed on every sheet?</b>
+<p>Target D07 · Document cleaning &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>No match</td>
+<td>No match</td><td class="miss">miss</td></tr><tr><td>BM25</td><td>No match</td>
+<td>No match</td><td class="miss">miss</td></tr><tr><td>Sentence Transformers</td><td>D07 / D10 / D09</td>
+<td>Document cleaning</td><td class="good">1</td></tr></table></div></article><article><b>Q08 · Which source details tell me where a quotation came from?</b>
+<p>Target D08 · Metadata &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D08</td>
+<td>Metadata</td><td class="good">1</td></tr><tr><td>BM25</td><td>D08</td>
+<td>Metadata</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D10 / D08 / D01</td>
+<td>Chunk overlap</td><td class="miss">2</td></tr></table></div></article><article><b>Q09 · How do I separate a PDF document into shorter parts?</b>
+<p>Target D09 · Chunking &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D07 / D09 / D02</td>
+<td>Document cleaning</td><td class="miss">2</td></tr><tr><td>BM25</td><td>D07 / D09 / D02</td>
+<td>Document cleaning</td><td class="miss">2</td></tr><tr><td>Sentence Transformers</td><td>D09 / D07 / D10</td>
+<td>Chunking</td><td class="good">1</td></tr></table></div></article><article><b>Q10 · Why copy the last few words of a section into the beginning of the following section?</b>
+<p>Target D10 · Chunk overlap &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D10</td>
+<td>Chunk overlap</td><td class="good">1</td></tr><tr><td>BM25</td><td>D10</td>
+<td>Chunk overlap</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D10 / D09 / D02</td>
+<td>Chunk overlap</td><td class="good">1</td></tr></table></div></article><article><b>Q11 · How often do the first three search results include a relevant answer?</b>
+<p>Target D11 · Hit Rate &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D05 / D06 / D11</td>
+<td>Hybrid retrieval</td><td class="miss">3</td></tr><tr><td>BM25</td><td>D05 / D06 / D11</td>
+<td>Hybrid retrieval</td><td class="miss">3</td></tr><tr><td>Sentence Transformers</td><td>D05 / D06 / D02</td>
+<td>Hybrid retrieval</td><td class="miss">5</td></tr></table></div></article><article><b>Q12 · Which metric rewards correct answers near the top of the search results?</b>
+<p>Target D12 · Mean Reciprocal Rank &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D05 / D09 / D12</td>
+<td>Hybrid retrieval</td><td class="miss">3</td></tr><tr><td>BM25</td><td>D05 / D12 / D09</td>
+<td>Hybrid retrieval</td><td class="miss">2</td></tr><tr><td>Sentence Transformers</td><td>D05 / D12 / D11</td>
+<td>Hybrid retrieval</td><td class="miss">2</td></tr></table></div></article><article><b>Q13 · Can two phrases mean the same thing without sharing vocabulary?</b>
+<p>Target D03 · Sentence embeddings &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D04 / D12</td>
+<td>Cosine similarity</td><td class="miss">miss</td></tr><tr><td>BM25</td><td>D04 / D12</td>
+<td>Cosine similarity</td><td class="miss">miss</td></tr><tr><td>Sentence Transformers</td><td>D03 / D10 / D06</td>
+<td>Sentence embeddings</td><td class="good">1</td></tr></table></div></article><article><b>Q14 · How can a chatbot consult external sources to support its reply?</b>
+<p>Target D06 · Retrieval-augmented generation (RAG) &nbsp; / &nbsp; paraphrase</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>No match</td>
+<td>No match</td><td class="miss">miss</td></tr><tr><td>BM25</td><td>No match</td>
+<td>No match</td><td class="miss">miss</td></tr><tr><td>Sentence Transformers</td><td>D06 / D09 / D08</td>
+<td>Retrieval-augmented generation (RAG)</td><td class="good">1</td></tr></table></div></article><article><b>Q15 · How is MRR calculated?</b>
+<p>Target D12 · Mean Reciprocal Rank &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D12</td>
+<td>Mean Reciprocal Rank</td><td class="good">1</td></tr><tr><td>BM25</td><td>D12</td>
+<td>Mean Reciprocal Rank</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D12 / D11 / D08</td>
+<td>Mean Reciprocal Rank</td><td class="good">1</td></tr></table></div></article><article><b>Q16 · Why do we use chunk overlap?</b>
+<p>Target D10 · Chunk overlap &nbsp; / &nbsp; keyword</p>
+<div><table><tr><th>Method</th><th>Top three IDs</th><th>First result</th><th>Target rank</th></tr><tr><td>TF-IDF</td><td>D10</td>
+<td>Chunk overlap</td><td class="good">1</td></tr><tr><td>BM25</td><td>D10</td>
+<td>Chunk overlap</td><td class="good">1</td></tr><tr><td>Sentence Transformers</td><td>D10 / D09 / D02</td>
+<td>Chunk overlap</td><td class="good">1</td></tr></table></div></article><h2>Course passages</h2><p><b>D01 · TF-IDF</b><br>TF-IDF weights a word by its frequency in a passage and its rarity across the collection.</p><p><b>D02 · BM25</b><br>BM25 ranks documents by keyword matches. It accounts for document length and limits the extra benefit of repeating a term.</p><p><b>D03 · Sentence embeddings</b><br>Sentence Transformers encode text as dense vectors so sentences with similar meanings can match despite different wording.</p><p><b>D04 · Cosine similarity</b><br>Cosine similarity compares the directions of two vectors using the cosine of the angle between them.</p><p><b>D05 · Hybrid retrieval</b><br>Hybrid retrieval combines lexical search scores with semantic vector search to rank the final results.</p><p><b>D06 · Retrieval-augmented generation (RAG)</b><br>Retrieval-augmented generation (RAG) fetches relevant evidence from a knowledge base before a language model writes its answer.</p><p><b>D07 · Document cleaning</b><br>Document cleaning removes repeated page headers and footers and fixes unnecessary spaces in extracted PDF text.</p><p><b>D08 · Metadata</b><br>Metadata records the source filename and page number of a passage so that a reader can check its origin.</p><p><b>D09 · Chunking</b><br>Chunking splits a long document into short passages that a search system can retrieve individually.</p><p><b>D10 · Chunk overlap</b><br>Chunk overlap repeats some words from the end of one passage at the start of the next to preserve context across boundaries.</p><p><b>D11 · Hit Rate</b><br>Hit Rate at k measures the fraction of questions with at least one relevant result in the first k positions.</p><p><b>D12 · Mean Reciprocal Rank</b><br>Mean Reciprocal Rank (MRR) averages the reciprocal of the first correct result&#x27;s rank over all queries. A miss contributes zero.</p></html>

@@ -1,0 +1,17 @@
+id,kind,query,expected
+Q01,keyword,How does TF-IDF weight a word?,D01
+Q02,keyword,How does BM25 handle document length?,D02
+Q03,keyword,What do Sentence Transformers encode?,D03
+Q04,keyword,What is cosine similarity?,D04
+Q05,keyword,What does hybrid retrieval combine?,D05
+Q06,keyword,What does RAG fetch before generation?,D06
+Q07,paraphrase,How can I get rid of the same heading printed on every sheet?,D07
+Q08,paraphrase,Which source details tell me where a quotation came from?,D08
+Q09,paraphrase,How do I separate a PDF document into shorter parts?,D09
+Q10,paraphrase,Why copy the last few words of a section into the beginning of the following section?,D10
+Q11,paraphrase,How often do the first three search results include a relevant answer?,D11
+Q12,paraphrase,Which metric rewards correct answers near the top of the search results?,D12
+Q13,paraphrase,Can two phrases mean the same thing without sharing vocabulary?,D03
+Q14,paraphrase,How can a chatbot consult external sources to support its reply?,D06
+Q15,keyword,How is MRR calculated?,D12
+Q16,keyword,Why do we use chunk overlap?,D10

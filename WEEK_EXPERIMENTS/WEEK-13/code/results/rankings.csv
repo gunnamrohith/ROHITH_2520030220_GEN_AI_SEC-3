@@ -1,0 +1,49 @@
+id,kind,question,method,expected,rank,top3,best,score
+Q01,keyword,How does TF-IDF weight a word?,TF-IDF,D01,1,D01,TF-IDF,0.60073
+Q02,keyword,How does BM25 handle document length?,TF-IDF,D02,1,D02 / D09 / D07,BM25,0.45255
+Q03,keyword,What do Sentence Transformers encode?,TF-IDF,D03,1,D03,Sentence embeddings,0.45943
+Q04,keyword,What is cosine similarity?,TF-IDF,D04,1,D04,Cosine similarity,0.61918
+Q05,keyword,What does hybrid retrieval combine?,TF-IDF,D05,1,D05 / D06,Hybrid retrieval,0.37395
+Q06,keyword,What does RAG fetch before generation?,TF-IDF,D06,1,D06,Retrieval-augmented generation (RAG),0.47184
+Q07,paraphrase,How can I get rid of the same heading printed on every sheet?,TF-IDF,D07,miss,No match,No match,
+Q08,paraphrase,Which source details tell me where a quotation came from?,TF-IDF,D08,1,D08,Metadata,0.31543
+Q09,paraphrase,How do I separate a PDF document into shorter parts?,TF-IDF,D09,2,D07 / D09 / D02,Document cleaning,0.36158
+Q10,paraphrase,Why copy the last few words of a section into the beginning of the following section?,TF-IDF,D10,1,D10,Chunk overlap,0.27681
+Q11,paraphrase,How often do the first three search results include a relevant answer?,TF-IDF,D11,3,D05 / D06 / D11,Hybrid retrieval,0.34211
+Q12,paraphrase,Which metric rewards correct answers near the top of the search results?,TF-IDF,D12,3,D05 / D09 / D12,Hybrid retrieval,0.42438
+Q13,paraphrase,Can two phrases mean the same thing without sharing vocabulary?,TF-IDF,D03,miss,D04 / D12,Cosine similarity,0.20639
+Q14,paraphrase,How can a chatbot consult external sources to support its reply?,TF-IDF,D06,miss,No match,No match,
+Q15,keyword,How is MRR calculated?,TF-IDF,D12,1,D12,Mean Reciprocal Rank,0.22689
+Q16,keyword,Why do we use chunk overlap?,TF-IDF,D10,1,D10,Chunk overlap,0.39147
+Q01,keyword,How does TF-IDF weight a word?,BM25,D01,1,D01,TF-IDF,7.43066
+Q02,keyword,How does BM25 handle document length?,BM25,D02,1,D02 / D09 / D07,BM25,5.54848
+Q03,keyword,What do Sentence Transformers encode?,BM25,D03,1,D03,Sentence embeddings,5.9631
+Q04,keyword,What is cosine similarity?,BM25,D04,1,D04,Cosine similarity,5.68223
+Q05,keyword,What does hybrid retrieval combine?,BM25,D05,1,D05 / D06,Hybrid retrieval,3.88928
+Q06,keyword,What does RAG fetch before generation?,BM25,D06,1,D06,Retrieval-augmented generation (RAG),6.16607
+Q07,paraphrase,How can I get rid of the same heading printed on every sheet?,BM25,D07,miss,No match,No match,
+Q08,paraphrase,Which source details tell me where a quotation came from?,BM25,D08,1,D08,Metadata,2.2891
+Q09,paraphrase,How do I separate a PDF document into shorter parts?,BM25,D09,2,D07 / D09 / D02,Document cleaning,3.4207
+Q10,paraphrase,Why copy the last few words of a section into the beginning of the following section?,BM25,D10,1,D10,Chunk overlap,2.05536
+Q11,paraphrase,How often do the first three search results include a relevant answer?,BM25,D11,3,D05 / D06 / D11,Hybrid retrieval,4.59634
+Q12,paraphrase,Which metric rewards correct answers near the top of the search results?,BM25,D12,2,D05 / D12 / D09,Hybrid retrieval,4.59634
+Q13,paraphrase,Can two phrases mean the same thing without sharing vocabulary?,BM25,D03,miss,D04 / D12,Cosine similarity,2.37929
+Q14,paraphrase,How can a chatbot consult external sources to support its reply?,BM25,D06,miss,No match,No match,
+Q15,keyword,How is MRR calculated?,BM25,D12,1,D12,Mean Reciprocal Rank,1.86492
+Q16,keyword,Why do we use chunk overlap?,BM25,D10,1,D10,Chunk overlap,4.11071
+Q01,keyword,How does TF-IDF weight a word?,Sentence Transformers,D01,1,D01 / D03 / D02,TF-IDF,0.8017
+Q02,keyword,How does BM25 handle document length?,Sentence Transformers,D02,1,D02 / D09 / D07,BM25,0.77166
+Q03,keyword,What do Sentence Transformers encode?,Sentence Transformers,D03,1,D03 / D06 / D10,Sentence embeddings,0.71635
+Q04,keyword,What is cosine similarity?,Sentence Transformers,D04,1,D04 / D03 / D10,Cosine similarity,0.81516
+Q05,keyword,What does hybrid retrieval combine?,Sentence Transformers,D05,1,D05 / D09 / D06,Hybrid retrieval,0.51141
+Q06,keyword,What does RAG fetch before generation?,Sentence Transformers,D06,1,D06 / D10 / D05,Retrieval-augmented generation (RAG),0.45884
+Q07,paraphrase,How can I get rid of the same heading printed on every sheet?,Sentence Transformers,D07,1,D07 / D10 / D09,Document cleaning,0.4119
+Q08,paraphrase,Which source details tell me where a quotation came from?,Sentence Transformers,D08,2,D10 / D08 / D01,Chunk overlap,0.17736
+Q09,paraphrase,How do I separate a PDF document into shorter parts?,Sentence Transformers,D09,1,D09 / D07 / D10,Chunking,0.5664
+Q10,paraphrase,Why copy the last few words of a section into the beginning of the following section?,Sentence Transformers,D10,1,D10 / D09 / D02,Chunk overlap,0.52138
+Q11,paraphrase,How often do the first three search results include a relevant answer?,Sentence Transformers,D11,5,D05 / D06 / D02,Hybrid retrieval,0.40665
+Q12,paraphrase,Which metric rewards correct answers near the top of the search results?,Sentence Transformers,D12,2,D05 / D12 / D11,Hybrid retrieval,0.42148
+Q13,paraphrase,Can two phrases mean the same thing without sharing vocabulary?,Sentence Transformers,D03,1,D03 / D10 / D06,Sentence embeddings,0.40762
+Q14,paraphrase,How can a chatbot consult external sources to support its reply?,Sentence Transformers,D06,1,D06 / D09 / D08,Retrieval-augmented generation (RAG),0.17026
+Q15,keyword,How is MRR calculated?,Sentence Transformers,D12,1,D12 / D11 / D08,Mean Reciprocal Rank,0.58181
+Q16,keyword,Why do we use chunk overlap?,Sentence Transformers,D10,1,D10 / D09 / D02,Chunk overlap,0.6621

@@ -1,0 +1,13 @@
+id,title,passage
+D01,TF-IDF,TF-IDF weights a word by its frequency in a passage and its rarity across the collection.
+D02,BM25,BM25 ranks documents by keyword matches. It accounts for document length and limits the extra benefit of repeating a term.
+D03,Sentence embeddings,Sentence Transformers encode text as dense vectors so sentences with similar meanings can match despite different wording.
+D04,Cosine similarity,Cosine similarity compares the directions of two vectors using the cosine of the angle between them.
+D05,Hybrid retrieval,Hybrid retrieval combines lexical search scores with semantic vector search to rank the final results.
+D06,Retrieval-augmented generation (RAG),Retrieval-augmented generation (RAG) fetches relevant evidence from a knowledge base before a language model writes its answer.
+D07,Document cleaning,Document cleaning removes repeated page headers and footers and fixes unnecessary spaces in extracted PDF text.
+D08,Metadata,Metadata records the source filename and page number of a passage so that a reader can check its origin.
+D09,Chunking,Chunking splits a long document into short passages that a search system can retrieve individually.
+D10,Chunk overlap,Chunk overlap repeats some words from the end of one passage at the start of the next to preserve context across boundaries.
+D11,Hit Rate,Hit Rate at k measures the fraction of questions with at least one relevant result in the first k positions.
+D12,Mean Reciprocal Rank,Mean Reciprocal Rank (MRR) averages the reciprocal of the first correct result's rank over all queries. A miss contributes zero.
